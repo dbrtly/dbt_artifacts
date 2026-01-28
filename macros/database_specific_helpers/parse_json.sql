@@ -14,3 +14,6 @@
     safe.parse_json("""{{ field }}""", wide_number_mode=>'round')
 {%- endmacro %}
 
+{% macro duckdb__parse_json(field) -%}
+    {{ field }}::JSON
+{% endmacro %}

@@ -26,6 +26,10 @@
    json
 {% endmacro %}
 
+{% macro duckdb__type_json() %}
+   json
+{% endmacro %}
+
 {#- ARRAY -#}
 
 {% macro type_array() %}
@@ -46,6 +50,10 @@
 
 {% macro trino__type_array() %}
    array(varchar)
+{% endmacro %}
+
+{% macro duckdb__type_array() %}
+   json
 {% endmacro %}
 
 {#- NUMERIC -#}%}

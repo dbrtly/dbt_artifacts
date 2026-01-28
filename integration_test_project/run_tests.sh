@@ -10,7 +10,7 @@ echo ""
 echo "Running tests"
 
 # Run tests for each database
-for db in postgres trino; do
+for db in postgres trino duckdb; do
     echo "================================================"
     echo "Running tests for $db..."
     echo "================================================"
